@@ -14,6 +14,7 @@ A collection of various data around my public persona
 
 
 ## Recent Updates
+* Finished reading [Trash! A Garbageman's Story](archive/books/trash-a-garbagemans-story.md)
 * Visited [Ecuador](travel.md)
 * Finished the [North Bend Trailfest Skyline 30k](running.md) trail race
 * Started reading Trash!: A Garbageman's Story
