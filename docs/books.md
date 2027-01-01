@@ -1,11 +1,11 @@
 # Books
 
 ## Active Books
-- Trash!: A Garbageman's Story by Simon Pare-Poupart
+- The Human Element by Loran Nordgren  
 
 
 ## Up Next
-- The Human Element by Loran Nordgren  
+- This Is How You Lose A Time Way by Amal El-Mohtar & Max Gladstone 
 - Earthly Order: How Natural Laws Define Human Life by Saleem H. Ali
 - How to Measure Anything by Douglas W. Hubbard
 - Build: An Unorthodox Guide to Making Things Worth Making by Tony Fadell
@@ -45,6 +45,7 @@ Submit a pull request with any suggested books you think I should read as additi
 ## Finished Books
 
 ### 2026
+- [Trash!: A Garbageman's Story](archive/books/trash-a-garbagemans-story.md) by Simon Pare-Poupart 👍
 - [Empire of AI: Dreams and Nightmares in Sam Altman's Open AI](archive/books/empire-of-ai.md) by Karen Hao 👍
 - [Thinking In Systems: A Primer](archive/books/thinking-in-systems.md) by Donella H. Meadows 👍
 - [The Managers Path](archive/books/the-managers-path.md) by Camille Fournier 👍
