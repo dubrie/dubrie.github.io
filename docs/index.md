@@ -14,6 +14,8 @@ A collection of various data around my public persona
 
 
 ## Recent Updates
+* Started reading The Human Element
+* Finished reading [Trash! A Garbageman's Story](archive/books/trash-a-garbagemans-story.md)
 * Visited [Ecuador](travel.md)
 * Finished the [North Bend Trailfest Skyline 30k](running.md) trail race
 * Started reading Trash!: A Garbageman's Story
@@ -22,7 +24,5 @@ A collection of various data around my public persona
 * Finished the [Canyons 50k by UTMB](running.md) trail race
 * Finished reading [Thinking In Systems: A Primer](archive/books/thinking-in-systems.md)
 * Started reading Thinking In Systems: A Primer
-* Started reading Empire of AI
-* Finished reading [The Manager's Path](archive/books/the-managers-path.md)
 
   
